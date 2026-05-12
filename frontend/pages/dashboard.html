@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - MaizeGuard</title>
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <nav class="dashboard-nav">
+        <div class="container">
+          <div class="logo">
+            <h2>🌽 MaizeGuard</h2>
+          </div>
+          <div class="user-info">
+            <span id="userName">Welcome, Farmer</span>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+          </div>
+        </div>
+      </nav>
+
+      <main class="dashboard-main">
+        <div class="container">
+          <div class="welcome-section">
+            <h1>Disease Detection Dashboard</h1>
+            <p>Upload a maize leaf image to detect diseases instantly</p>
+          </div>
+
+          <!-- Prediction Card -->
+          <div class="prediction-card">
+            <h2>📸 Upload Leaf Image</h2>
+            <div class="upload-area" id="uploadArea">
+              <div class="upload-icon">📤</div>
+              <p>Click or drag & drop to upload</p>
+              <p style="font-size: 0.875rem; color: #6b7280">
+                Supports: JPG, PNG, JPEG, WEBP (Max 16MB)
+              </p>
+              <input
+                type="file"
+                id="fileInput"
+                class="file-input"
+                accept="image/*" />
+            </div>
+
+            <div id="previewContainer" class="preview-container"></div>
+
+            <button
+              id="predictBtn"
+              class="btn btn-primary predict-btn"
+              style="display: none">
+              Analyze Disease
+            </button>
+          </div>
+
+          <!-- Loading Indicator -->
+          <div id="loading" class="loading" style="display: none">
+            <div class="spinner"></div>
+            <p>Analyzing image... Please wait</p>
+          </div>
+
+          <!-- Results Card -->
+          <div id="resultCard" class="result-card">
+            <h2>📊 Analysis Results</h2>
+            <div id="resultContent"></div>
+          </div>
+
+          <!-- History Section -->
+          <div class="history-section">
+            <h2>📜 Prediction History</h2>
+            <div id="historyList" class="history-grid">
+              <p>Loading history...</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/dashboard.js"></script>
+    <script src="../js/prediction.js"></script>
+  </body>
+</html>

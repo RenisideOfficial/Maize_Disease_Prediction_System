@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maize Diseases - MaizeGuard</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <style>
+      .diseases-hero {
+        background: linear-gradient(
+          135deg,
+          var(--primary-dark) 0%,
+          var(--primary-color) 100%
+        );
+        color: var(--white);
+        padding: 100px 0 60px;
+        text-align: center;
+      }
+
+      .disease-detail {
+        padding: 60px 0;
+        border-bottom: 1px solid #e5e7eb;
+      }
+
+      .disease-detail:last-child {
+        border-bottom: none;
+      }
+
+      .disease-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center;
+      }
+
+      .disease-detail:nth-child(even) .disease-content {
+        direction: rtl;
+      }
+
+      .disease-detail:nth-child(even) .disease-info {
+        direction: ltr;
+      }
+
+      .disease-image {
+        background: var(--bg-light);
+        border-radius: 1rem;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .disease-emoji {
+        font-size: 8rem;
+      }
+
+      .symptoms-list {
+        list-style: none;
+        padding: 0;
+      }
+
+      .symptoms-list li {
+        padding: 0.5rem 0;
+        padding-left: 1.5rem;
+        position: relative;
+      }
+
+      .symptoms-list li:before {
+        content: "⚠️";
+        position: absolute;
+        left: 0;
+      }
+
+      .treatment-box {
+        background: #f0fdf4;
+        padding: 1rem;
+        border-radius: 0.5rem;
+        margin-top: 1rem;
+      }
+
+      @media (max-width: 768px) {
+        .disease-content,
+        .disease-detail:nth-child(even) .disease-content {
+          grid-template-columns: 1fr;
+          direction: ltr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <h1>🌽 MaizeGuard</h1>
+        </div>
+        <div class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="diseases.html">Diseases</a>
+          <a href="contact.html">Contact</a>
+          <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="diseases-hero">
+      <div class="container">
+        <h1>Maize Diseases We Detect</h1>
+        <p>Learn about common maize diseases and how to identify them</p>
+      </div>
+    </section>
+
+    <!-- Common Rust -->
+    <section class="disease-detail">
+      <div class="container">
+        <div class="disease-content">
+          <div class="disease-image">
+            <div class="disease-emoji">🍂</div>
+          </div>
+          <div class="disease-info">
+            <h2>Common Rust</h2>
+            <p><strong>Caused by:</strong> Puccinia sorghi fungus</p>
+            <h3>Symptoms:</h3>
+            <ul class="symptoms-list">
+              <li>Small, circular to oval pustules on leaf surfaces</li>
+              <li>Reddish-brown to cinnamon-brown color</li>
+              <li>Pustules appear primarily on upper leaf surfaces</li>
+              <li>Severe infection causes leaf death</li>
+            </ul>
+            <div class="treatment-box">
+              <strong>💊 Treatment:</strong> Apply fungicides containing
+              Azoxystrobin or Pyraclostrobin. Plant resistant varieties when
+              available.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gray Leaf Spot -->
+    <section class="disease-detail">
+      <div class="container">
+        <div class="disease-content">
+          <div class="disease-image">
+            <div class="disease-emoji">🍃</div>
+          </div>
+          <div class="disease-info">
+            <h2>Gray Leaf Spot</h2>
+            <p><strong>Caused by:</strong> Cercospora zeae-maydis fungus</p>
+            <h3>Symptoms:</h3>
+            <ul class="symptoms-list">
+              <li>Rectangular to diamond-shaped lesions</li>
+              <li>Grayish-tan color with dark borders</li>
+              <li>Lesions parallel to leaf veins</li>
+              <li>Severe infection causes leaf blighting</li>
+            </ul>
+            <div class="treatment-box">
+              <strong>💊 Treatment:</strong> Use fungicides containing
+              Azoxystrobin or Fluxapyroxad. Practice crop rotation and residue
+              management.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Northern Leaf Blight -->
+    <section class="disease-detail">
+      <div class="container">
+        <div class="disease-content">
+          <div class="disease-image">
+            <div class="disease-emoji">🌿</div>
+          </div>
+          <div class="disease-info">
+            <h2>Northern Leaf Blight</h2>
+            <p><strong>Caused by:</strong> Exserohilum turcicum fungus</p>
+            <h3>Symptoms:</h3>
+            <ul class="symptoms-list">
+              <li>Long, elliptical cigar-shaped lesions</li>
+              <li>Grayish-green to tan lesions</li>
+              <li>Lesions may reach up to 10 inches long</li>
+              <li>Can cause significant yield loss</li>
+            </ul>
+            <div class="treatment-box">
+              <strong>💊 Treatment:</strong> Apply fungicides containing
+              Azoxystrobin or Pyraclostrobin. Plant resistant hybrids and
+              practice crop rotation.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Healthy Plant -->
+    <section class="disease-detail">
+      <div class="container">
+        <div class="disease-content">
+          <div class="disease-image">
+            <div class="disease-emoji">✅</div>
+          </div>
+          <div class="disease-info">
+            <h2>Healthy Maize Plant</h2>
+            <p><strong>Characteristics of a healthy plant:</strong></p>
+            <ul class="symptoms-list">
+              <li>Vibrant green leaves with no discoloration</li>
+              <li>No spots, pustules, or lesions on leaves</li>
+              <li>Strong stalk structure</li>
+              <li>Good ear development</li>
+            </ul>
+            <div class="treatment-box">
+              <strong>💊 Prevention:</strong> Continue good agricultural
+              practices including proper spacing, balanced fertilization, and
+              regular monitoring.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prevention Tips -->
+    <section style="padding: 60px 0; background: var(--bg-light)">
+      <div class="container">
+        <h2 class="section-title">General Prevention Tips</h2>
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🌱</div>
+            <h3>Crop Rotation</h3>
+            <p>Rotate maize with non-host crops to reduce disease pressure</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">💧</div>
+            <h3>Proper Spacing</h3>
+            <p>
+              Adequate spacing improves air circulation and reduces humidity
+            </p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🧪</div>
+            <h3>Resistant Varieties</h3>
+            <p>Plant disease-resistant hybrid varieties when available</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>🌽 MaizeGuard</h3>
+            <p>AI-powered early detection for maize diseases</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="diseases.html">Diseases</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@maizeguard.com</p>
+            <p>Phone: +234 XXX XXX XXX</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 MaizeGuard. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - MaizeGuard</title>
+    <link rel="stylesheet" href="../styles/main.css" />
+    <style>
+      .contact-hero {
+        background: linear-gradient(
+          135deg,
+          var(--primary-dark) 0%,
+          var(--primary-color) 100%
+        );
+        color: var(--white);
+        padding: 100px 0 60px;
+        text-align: center;
+      }
+
+      .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        padding: 60px 0;
+      }
+
+      .contact-info {
+        background: var(--bg-light);
+        padding: 2rem;
+        border-radius: 1rem;
+      }
+
+      .contact-detail {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+        padding: 1rem;
+        background: var(--white);
+        border-radius: 0.5rem;
+      }
+
+      .contact-icon {
+        font-size: 2rem;
+      }
+
+      .contact-form {
+        background: var(--white);
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: var(--shadow-lg);
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        width: 100%;
+        padding: 0.75rem;
+        border: 1px solid #d1d5db;
+        border-radius: 0.375rem;
+        font-family: inherit;
+      }
+
+      .form-group textarea {
+        resize: vertical;
+      }
+
+      .faq-section {
+        background: var(--bg-light);
+        padding: 60px 0;
+      }
+
+      .faq-grid {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      .faq-item {
+        background: var(--white);
+        margin-bottom: 1rem;
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+
+      .faq-question {
+        padding: 1rem 1.5rem;
+        background: var(--white);
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
+      }
+
+      .faq-answer {
+        padding: 0 1.5rem;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+
+      .faq-item.active .faq-answer {
+        padding: 0 1.5rem 1rem;
+        max-height: 300px;
+      }
+
+      .map-container {
+        margin-top: 2rem;
+        border-radius: 0.5rem;
+        overflow: hidden;
+      }
+
+      @media (max-width: 768px) {
+        .contact-wrapper {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">
+          <h1>🌽 MaizeGuard</h1>
+        </div>
+        <div class="nav-links">
+          <a href="../index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="diseases.html">Diseases</a>
+          <a href="contact.html">Contact</a>
+          <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Have questions? We're here to help</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p style="margin-top: 1rem; margin-bottom: 2rem">
+            We'd love to hear from you. Send us a message and we'll respond as
+            soon as possible.
+          </p>
+
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h3>Visit Us</h3>
+              <p>Agricultural Technology Hub, Lagos, Nigeria</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h3>Email Us</h3>
+              <p>support@maizeguard.com</p>
+              <p>partnerships@maizeguard.com</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h3>Call Us</h3>
+              <p>+234 (0) 123 456 789</p>
+              <p>Mon-Fri, 9am-6pm</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon">💬</div>
+            <div>
+              <h3>Social Media</h3>
+              <p>Twitter: @MaizeGuard</p>
+              <p>Facebook: MaizeGuard Nigeria</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h2>Send us a Message</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <div class="faq-question">
+              How accurate is the disease detection?
+              <span>+</span>
+            </div>
+            <div class="faq-answer">
+              Our model achieves over 95% accuracy on validation data, but
+              results should always be verified by agricultural experts for
+              critical decisions.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Is the service free?
+              <span>+</span>
+            </div>
+            <div class="faq-answer">
+              Yes, MaizeGuard is completely free for farmers and agricultural
+              researchers. We believe in democratizing access to agricultural
+              technology.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              What image formats are supported?
+              <span>+</span>
+            </div>
+            <div class="faq-answer">
+              We support JPG, PNG, JPEG, and WEBP formats. Maximum file size is
+              16MB.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Can I use it offline?
+              <span>+</span>
+            </div>
+            <div class="faq-answer">
+              Currently, MaizeGuard requires an internet connection for AI
+              analysis. However, we're working on an offline version for areas
+              with limited connectivity.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>🌽 MaizeGuard</h3>
+            <p>AI-powered early detection for maize diseases</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="../index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="diseases.html">Diseases</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="footer-section">
+            <h4>Contact</h4>
+            <p>Email: support@maizeguard.com</p>
+            <p>Phone: +234 XXX XXX XXX</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 MaizeGuard. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // FAQ Toggle
+      document.querySelectorAll(".faq-question").forEach((question) => {
+        question.addEventListener("click", () => {
+          const faqItem = question.parentElement;
+          faqItem.classList.toggle("active");
+
+          const span = question.querySelector("span");
+          span.textContent = faqItem.classList.contains("active") ? "−" : "+";
+        });
+      });
+
+      // Contact Form Handler
+      document
+        .getElementById("contactForm")
+        ?.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          alert("Thank you for your message! We will get back to you soon.");
+          e.target.reset();
+        });
+    </script>
+  </body>
+</html>

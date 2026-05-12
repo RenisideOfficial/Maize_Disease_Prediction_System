@@ -1,0 +1,122 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+backend/linux_venv/
+backend/*venv*/
+
+# Model files - ignore both .h5 and .keras
+*.h5
+*.keras
+backend/models/*.h5
+backend/models/*.keras
+backend/models/*.h5
+backend/models/*.keras
+!backend/models/.gitkeep
+
+# Uploaded images
+backend/uploads/
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.webp
+!frontend/img/*.jpg
+!frontend/img/*.jpeg
+!frontend/img/*.png
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+backend/logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Flask
+instance/
+.webassets-cache
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Frontend build files
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Windows
+*.exe
+*.dll
+
+# WSL
+*.vhdx
+
+# Secrets and keys
+*.pem
+*.key
+*.crt
+
+# Training checkpoints
+*.ckpt
+checkpoints/
+*.pb
+
+# TensorFlow
+*.tflite
+*.pb
